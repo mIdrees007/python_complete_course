@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # python-complete-course
 Complete Python course with Python basics, OOP concepts, and real-world projects.
 # Python Complete Course
@@ -136,3 +137,6 @@ GitHub: https://github.com/mIdrees007
 www.linkedin.com/in/muhammad-idrees-2b51b8330
 
 ---
+=======
+# python_complete_course
+>>>>>>> 1f30ecc377586a812bb1a8a5302bb8956e5f5ff8
